@@ -1,0 +1,68 @@
+"Phrases"
+{
+    "wave_start"
+    {
+        "en"    "Wave {1} started! Eliminate all zombies."
+        "fr"    "Vague {1} commencée ! Éliminez tous les zombies."
+    }
+    "wave_end"
+    {
+        "en"    "Wave {1} complete! Shop opens for {2} seconds."
+        "fr"    "Vague {1} terminée ! Le shop est ouvert pendant {2} secondes."
+    }
+    "wave_announce"
+    {
+        "en"    "— WAVE {1} —"
+        "fr"    "— VAGUE {1} —"
+    }
+    "wave_boss"
+    {
+        "en"    "!! WAVE {1} !!\nBOSS WAVE"
+        "fr"    "!! VAGUE {1} !!\nVAGUE BOSS"
+    }
+    "game_over"
+    {
+        "en"    "GAME OVER — Survived {1} waves."
+        "fr"    "GAME OVER — {1} vagues survivées."
+    }
+    "credits_gain"
+    {
+        "en"    "+{1} credits (total: {2})"
+        "fr"    "+{1} crédits (total : {2})"
+    }
+    "not_enough_credits"
+    {
+        "en"    "Not enough credits. Need {1}, have {2}."
+        "fr"    "Pas assez de crédits. Besoin : {1}, tu as : {2}."
+    }
+    "perk_already_owned"
+    {
+        "en"    "You already have {1}."
+        "fr"    "Tu as déjà {1}."
+    }
+    "perk_slots_full"
+    {
+        "en"    "Perk slots full! Max {1} perks."
+        "fr"    "Emplacements de perks pleins ! Max {1} perks."
+    }
+    "perk_activated"
+    {
+        "en"    "{1} activated! ({2}/{3} perks)"
+        "fr"    "{1} activé ! ({2}/{3} perks)"
+    }
+    "vampire_regen"
+    {
+        "en"    "Vampire +{1} HP"
+        "fr"    "Vampire +{1} PV"
+    }
+    "headshot_bonus"
+    {
+        "en"    "Headshot bonus! +{1} credits"
+        "fr"    "Bonus headshot ! +{1} crédits"
+    }
+    "survival_bonus"
+    {
+        "en"    "Wave survival bonus! +{1} credits"
+        "fr"    "Bonus de survie ! +{1} crédits"
+    }
+}
